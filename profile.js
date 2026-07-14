@@ -11,11 +11,11 @@ If you do not have a link yet, leave that section as an empty list: []
 */
 
 const studentProfile = {
-  name: "Your Name",
+  name: "Jeancarlo Martinez",
 
   tagline: "DREAM-High Scholar | Computational Biology Portfolio",
 
-  bio: "Write a short paragraph about yourself here. You might include your scientific interests, what you hope to learn in DREAM-High, and something you are excited to explore in computational biology.",
+  bio: "Some interests I have are studying biology itself, and in the future studying pharmaceuticals or zoology.I hope to achieve new learning expierences while in DREAM High and I hope to better understand coding to apply it as an asset in the future.",
 
   /*
   Optional photo:
@@ -39,11 +39,11 @@ const studentProfile = {
   rpubs: [
     {
       title: "Introduction to R",
-      url: "https://rpubs.com/"
+      url: "https://dream-high-rstudio.org/files/DREAM-High_2026/Introduction/Part1_RStudio_Introduction.html"
     },
     {
       title: "Finding Patterns with Heatmaps",
-      url: "https://rpubs.com/"
+      url: "https://rpubs.com/Jeancarlo9/1447048"
     }
   ],
 
@@ -65,7 +65,7 @@ const studentProfile = {
   github: [
     {
       title: "My GitHub Profile",
-      url: "https://github.com/"
+      url: "https://github.com/Jeancarlo9"
     }
   ]
 };
