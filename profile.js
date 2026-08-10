@@ -38,13 +38,21 @@ const studentProfile = {
   */
   rpubs: [
     {
-      title: "Introduction to R",
-      url: "https://dream-high-rstudio.org/files/DREAM-High_2026/Introduction/Part1_RStudio_Introduction.html"
+      title: "Breast Cancer Cell Lines",
+      url: "https://rpubs.com/Jeancarlo9/1451193"
+    },
+    {
+      title: "Heatmaps with TCGA Breast Cancer Gene Expression Data",
+      url: "https://rpubs.com/Jeancarlo9/1449818"
+    },
+    {
+      title: "Exploring TCGA Breast Cancer Clinical Data",
+      url: "https://rpubs.com/Jeancarlo9/1448274"
     },
     {
       title: "Finding Patterns with Heatmaps",
       url: "https://rpubs.com/Jeancarlo9/1447048"
-    }
+    },
   ],
 
   /*
